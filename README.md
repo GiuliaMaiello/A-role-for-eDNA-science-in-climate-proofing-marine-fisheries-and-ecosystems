@@ -21,5 +21,5 @@ The scripts were run in R (4.6.1). Run each script from the folder containing th
 `Figures_3_4.R` retrieves occurrence data from GBIF with the `rgbif` package. GBIF credentials, if needed, should be set in your own `.Renviron` file and are **not** included in this repository.
 
 ## Contact
-Stefano Mariani — s.mariani@ljmu.ac.uk
-Giulia Maiello — giulia.maiello@outlook.com
+- Stefano Mariani — s.mariani@ljmu.ac.uk
+- Giulia Maiello — giulia.maiello@outlook.com
