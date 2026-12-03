@@ -1,6 +1,6 @@
 # A role for eDNA science in climate-proofing marine fisheries and ecosystems
 
-Data and code associated with the article **"A role for eDNA science in climate-proofing marine fisheries and ecosystems"** by Mariani et al., under review at *Fish and Fisheries*.
+Data and code associated with the article **"A role for eDNA science in climate-proofing marine fisheries and ecosystems"** by Mariani et al., in revision.
 
 ## Contents
 
